@@ -57,21 +57,24 @@
         <strong>Baccudoku</strong> (pacchetto <code>com.baccudoku.app</code>) gestisce le informazioni degli utenti.
     </p>
 
-    <h2>1. Raccolta e Condivisione dei Dati</h2>
+    <h2>1. Raccolta, Archiviazione Locale e Backup Android</h2>
     <p>
-        <strong>Baccudoku non raccoglie, non memorizza su server esterni, non trasmette e non condivide alcun dato personale.</strong>
-        L'applicazione funziona interamente in locale (offline) sul dispositivo dell'utente.
-        I salvataggi delle partite, le preferenze grafiche (tema chiaro/scuro), le statistiche locali e lo stato PRO vengono archiviati esclusivamente nella memoria locale del dispositivo tramite Android DataStore.
+        <strong>Baccudoku non raccoglie, non memorizza su server proprietari dello sviluppatore e non condivide alcun dato personale.</strong>
+        I salvataggi delle partite, le preferenze grafiche (tema chiaro/scuro), le statistiche locali e lo stato PRO vengono archiviati localmente sul dispositivo tramite Android DataStore.
+    </p>
+    <p>
+        Poiché la funzione di sistema <strong>Android Auto Backup</strong> è abilitata, se hai attivato il backup del dispositivo nelle impostazioni di Android, il sistema operativo può salvare automaticamente una copia cifrata delle tue preferenze locali sul tuo account Google Drive personale per ripristinarle su un nuovo dispositivo. Lo sviluppatore non ha alcun accesso a tale backup.
     </p>
 
-    <h2>2. Utilizzo del Permesso Fotocamera (CAMERA)</h2>
+    <h2>2. Utilizzo del Permesso Fotocamera (CAMERA) e Google ML Kit</h2>
     <p>
         L'applicazione richiede il permesso di accesso alla fotocamera (<code>android.permission.CAMERA</code>)
         esclusivamente su richiesta esplicita dell'utente per la funzionalità di <strong>Scansione OCR di griglie Sudoku</strong>.
     </p>
     <ul>
         <li>Le immagini acquisite dalla fotocamera o selezionate dalla galleria vengono elaborate <strong>interamente in locale sul dispositivo</strong> tramite Google ML Kit (On-Device Text Recognition).</li>
-        <li>Nessuna foto, immagine o dato estratto viene mai inviato a server esterni o condiviso con terze parti.</li>
+        <li>Nessuna foto, immagine o contenuto estratto viene mai inviato a server esterni o condiviso con terze parti.</li>
+        <li>Secondo i <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">Termini di servizio di Google ML Kit</a>, la libreria Google ML Kit può raccogliere metriche tecniche e diagnostiche anonime (come tempi di elaborazione e informazioni di sistema dell'API) per migliorare stabilità e prestazioni dell'SDK.</li>
     </ul>
 
     <h2>3. Acquisti In-App (Google Play Billing)</h2>
@@ -95,7 +98,7 @@
     <h2>6. Contatti</h2>
     <p>
         Per qualsiasi domanda o chiarimento in merito alla presente Informativa sulla Privacy, è possibile contattare lo sviluppatore all'indirizzo email:<br>
-        <strong>baccudoku.support@gmail.com</strong>
+        <strong>vincenzo.costanzo27@gmail.com</strong>
     </p>
 
     <footer>
